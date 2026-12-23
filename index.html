@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Lè Yè">
+  <meta name="theme-color" content="#111518">
+  <meta name="description" content="Lè Yè (乐夜) — A cozy, bedtime-friendly Chinese radical Match-3 puzzle game designed for winding down.">
+  <title>Lè Yè · 乐夜</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+  <link rel="icon" type="image/png" sizes="180x180" href="./icon-180.png">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111518'/%3E%3Crect x='14' y='14' width='36' height='36' rx='10' fill='%231D2328' stroke='%23C8A252' stroke-width='2.5'/%3E%3Crect x='25' y='9' width='14' height='4' rx='2' fill='%23B85D4F'/%3E%3Crect x='25' y='51' width='14' height='4' rx='2' fill='%23B85D4F'/%3E%3Ctext x='32' y='34' text-anchor='middle' dominant-baseline='central' font-family='serif' font-size='20' font-weight='700' fill='%23EFE6D5'%3E%E4%B9%90%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Pure CSS/SVG Atmospheric Midnight Ink-Wash Backdrop -->
+  <div class="scene-backdrop" aria-hidden="true">
+    <div class="backdrop-glow"></div>
+    <div class="backdrop-grain"></div>
+    <svg class="backdrop-art" viewBox="0 0 430 932" preserveAspectRatio="xMidYMax slice" fill="none">
+      <defs>
+        <linearGradient id="mistFar" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#222B33" stop-opacity="0.46"/>
+          <stop offset="100%" stop-color="#111518" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="mistMid" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#1B2329" stop-opacity="0.65"/>
+          <stop offset="100%" stop-color="#111518" stop-opacity="0.1"/>
+        </linearGradient>
+        <linearGradient id="mistNear" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#151B20" stop-opacity="0.88"/>
+          <stop offset="100%" stop-color="#0E1215" stop-opacity="0.96"/>
+        </linearGradient>
+        <radialGradient id="cornerLanternGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#C8A252" stop-opacity="0.22"/>
+          <stop offset="55%" stop-color="#B85D4F" stop-opacity="0.06"/>
+          <stop offset="100%" stop-color="#111518" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <!-- Soft crescent moon -->
+      <path d="M352 96 A22 22 0 1 0 374 128 A17 17 0 1 1 352 96 Z" fill="#C8A252" opacity="0.22"/>
+
+      <!-- Hanging lantern silhouette -->
+      <g class="ambient-lantern" opacity="0.48">
+        <circle cx="52" cy="116" r="56" fill="url(#cornerLanternGlow)"/>
+        <line x1="52" y1="0" x2="52" y2="86" stroke="#C8A252" stroke-width="1" stroke-opacity="0.35"/>
+        <rect x="42" y="86" width="20" height="4" rx="2" fill="#B85D4F" opacity="0.75"/>
+        <rect x="37" y="90" width="30" height="38" rx="13" fill="#2A211B" stroke="#C8A252" stroke-width="1.2" stroke-opacity="0.5"/>
+        <rect x="42" y="128" width="20" height="4" rx="2" fill="#B85D4F" opacity="0.75"/>
+        <line x1="52" y1="132" x2="52" y2="152" stroke="#B85D4F" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+      </g>
+
+      <!-- Layered misty mountains (shuimohua) -->
+      <path d="M-20 710 Q48 632 132 676 Q216 718 302 648 Q376 592 455 660 L455 932 L-20 932 Z" fill="url(#mistFar)"/>
+      <path d="M-20 768 Q76 704 176 750 Q268 792 356 728 Q410 690 455 724 L455 932 L-20 932 Z" fill="url(#mistMid)"/>
+      <path d="M-20 832 Q92 786 198 824 Q306 862 455 802 L455 932 L-20 932 Z" fill="url(#mistNear)"/>
+    </svg>
+  </div>
+
+  <!-- Main App Shell -->
+  <div id="app" class="app-shell training-wheels-on is-behind-menu" aria-hidden="true">
+    <header class="top-header">
+      <button id="brand-menu-btn" class="brand-lockup" type="button" aria-label="Return to main menu" title="Main Menu">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 32" fill="none">
+            <line x1="14" y1="1" x2="14" y2="5" stroke="#C8A252" stroke-width="1.4" stroke-linecap="round"/>
+            <rect x="9" y="5" width="10" height="2.6" rx="1.2" fill="#B85D4F"/>
+            <rect x="5.5" y="7.8" width="17" height="16.4" rx="7" fill="#2A211C" stroke="#C8A252" stroke-width="1.35"/>
+            <circle cx="14" cy="16" r="4.2" fill="#C8A252" opacity="0.24"/>
+            <circle cx="14" cy="16" r="1.8" fill="#E8D2A0" opacity="0.72"/>
+            <rect x="9" y="24.4" width="10" height="2.6" rx="1.2" fill="#B85D4F"/>
+            <line x1="14" y1="27" x2="14" y2="31" stroke="#B85D4F" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">
+            <span class="brand-zh">乐夜</span>
+            <span class="brand-en">Lè Yè</span>
+          </span>
+          <span id="level-badge" class="level-badge">W1 · L1 · 山水自然</span>
+        </span>
+      </button>
+
+      <div class="header-actions">
+        <button id="btn-worlds" class="icon-btn" type="button" aria-label="Worlds and Collection" title="Worlds & Collection">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H11v16H6.5A2.5 2.5 0 0 0 4 22V6.5Z"/>
+            <path d="M20 6.5A2.5 2.5 0 0 0 17.5 4H13v16h4.5a2.5 2.5 0 0 1 2.5 2V6.5Z"/>
+          </svg>
+        </button>
+
+        <button id="btn-training-wheels" class="icon-btn" type="button" aria-label="Toggle radical color hints" aria-pressed="true" title="Color hints">
+          <svg class="icon-hints-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5-9.5-6.5-9.5-6.5Z"/>
+            <circle cx="12" cy="12" r="2.8" fill="currentColor" fill-opacity="0.25"/>
+          </svg>
+          <svg class="icon-hints-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17.9 17.9A10.1 10.1 0 0 1 12 19.5c-6 0-9.5-7.5-9.5-7.5a17.7 17.7 0 0 1 4.1-5"/>
+            <path d="M9.9 5.7A9.6 9.6 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a18.2 18.2 0 0 1-2.2 3.1"/>
+            <line x1="3.5" y1="3.5" x2="20.5" y2="20.5"/>
+          </svg>
+        </button>
+
+        <button id="btn-mute" class="icon-btn" type="button" aria-label="Toggle audio" aria-pressed="false" title="Audio">
+          <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5.5 6.5 9.2H3.5v5.6h3L11 18.5v-13Z"/>
+            <path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/>
+            <path d="M18.3 5.8a8.8 8.8 0 0 1 0 12.4"/>
+          </svg>
+          <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5.5 6.5 9.2H3.5v5.6h3L11 18.5v-13Z"/>
+            <line x1="16" y1="9.5" x2="21" y2="14.5"/>
+            <line x1="21" y1="9.5" x2="16" y2="14.5"/>
+          </svg>
+        </button>
+
+        <button id="btn-help" class="icon-btn" type="button" aria-label="How to play" title="How to play">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M9.6 9.3a2.6 2.6 0 0 1 5 .8c0 1.7-2.6 2.1-2.6 3.7"/>
+            <circle cx="12" cy="16.8" r="0.65" fill="currentColor" stroke="none"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Cozy Lantern Goals -->
+    <section class="goal-strip" aria-label="Level goals">
+      <div class="goal-meta">
+        <span id="world-level-label" class="world-level-label">Stream &amp; Grove</span>
+        <div id="stage-score-pill" class="stage-score-pill" aria-label="Stage score">
+          <span class="score-label">Score</span>
+          <span id="stage-score-value" class="score-value">0</span>
+          <span id="stage-combo-badge" class="score-combo-badge" hidden>×2</span>
+        </div>
+      </div>
+      <div class="goal-par-row" aria-label="Moves and star target">
+        <span id="stage-moves-label" class="stage-moves-label">0 moves</span>
+        <span id="stage-par-label" class="stage-par-label">★★★ ≤ 16</span>
+      </div>
+      <div id="goal-chips" class="goal-chips"></div>
+    </section>
+
+    <!-- Non-blocking Top Info Pill with Dedicated Pronunciation Button -->
+    <div id="info-pill" class="info-pill" aria-live="polite">
+      <div class="pill-info-group">
+        <span id="pill-char" class="pill-char">河</span>
+        <span class="pill-divider" aria-hidden="true">·</span>
+        <span id="pill-pinyin" class="pill-pinyin">hé</span>
+        <span class="pill-divider" aria-hidden="true">·</span>
+        <span id="pill-meaning" class="pill-meaning">river</span>
+        <span id="pill-radical-badge" class="pill-radical-badge">氵 Water</span>
+      </div>
+      <button id="btn-speak" class="pill-speak-btn" type="button" aria-label="Listen to Mandarin pronunciation" title="Listen to pronunciation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 5.2 6.4 9H3.5v6h2.9L11 18.8V5.2Z" fill="currentColor" fill-opacity="0.18"/>
+          <path d="M15 8.5a4.9 4.9 0 0 1 0 7"/>
+          <path d="M18.2 5.7a8.9 8.9 0 0 1 0 12.6"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- 6x6 Puzzle Board -->
+    <main class="board-wrapper" id="board-wrapper">
+      <div class="board-frame">
+        <div class="frame-corner tl" aria-hidden="true"></div>
+        <div class="frame-corner tr" aria-hidden="true"></div>
+        <div class="frame-corner bl" aria-hidden="true"></div>
+        <div class="frame-corner br" aria-hidden="true"></div>
+
+        <div id="board-stage" class="board-stage" role="application" aria-label="6 by 6 Chinese radical match-3 board">
+          <div id="board-slots" class="board-slots" aria-hidden="true"></div>
+          <div id="board-tiles" class="board-tiles"></div>
+          <div id="board-ink-overlay" class="board-ink-overlay" aria-hidden="true"></div>
+          <div id="board-fx" class="board-fx" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div id="board-toast" class="board-toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <!-- Quiet Radical Legend Footer -->
+    <footer class="bottom-bar">
+      <div id="radical-legend" class="radical-legend" aria-label="Active radicals"></div>
+      <div class="footer-status">
+        <span id="mode-caption" class="mode-caption">Guided · Color Cues On</span>
+        <span id="learned-caption" class="learned-caption">0 / 157 learned</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Full-Screen Midnight Ink & Lanterns Main Menu -->
+  <section id="main-menu" class="main-menu is-open" aria-label="Main Menu">
+    <div class="menu-hero">
+      <div class="menu-lantern" aria-hidden="true">
+        <svg viewBox="0 0 120 148" fill="none">
+          <defs>
+            <radialGradient id="menuGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#E8C273" stop-opacity="0.38"/>
+              <stop offset="55%" stop-color="#B85D4F" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#111518" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="menuLanternBody" cx="50%" cy="46%" r="52%">
+              <stop offset="0%" stop-color="#E4BF76" stop-opacity="0.92"/>
+              <stop offset="54%" stop-color="#C26E55" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#7D3B32" stop-opacity="0.95"/>
+            </radialGradient>
+          </defs>
+          <circle cx="60" cy="68" r="56" fill="url(#menuGlow)"/>
+          <line x1="60" y1="4" x2="60" y2="26" stroke="#C8A252" stroke-width="2" stroke-opacity="0.72"/>
+          <rect x="44" y="25" width="32" height="7" rx="3" fill="#B85D4F" stroke="#C8A252" stroke-width="1.2"/>
+          <rect x="26" y="32" width="68" height="70" rx="30" fill="url(#menuLanternBody)" stroke="#C8A252" stroke-width="2"/>
+          <path d="M44 35 Q36 67 44 99" stroke="#5E2D24" stroke-width="1.1" stroke-opacity="0.28" fill="none"/>
+          <path d="M76 35 Q84 67 76 99" stroke="#5E2D24" stroke-width="1.1" stroke-opacity="0.28" fill="none"/>
+          <text x="60" y="68" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="28" font-weight="700" fill="#2A1A14" opacity="0.88">乐</text>
+          <rect x="44" y="102" width="32" height="7" rx="3" fill="#B85D4F" stroke="#C8A252" stroke-width="1.2"/>
+          <circle cx="60" cy="113" r="3" fill="#C8A252"/>
+          <line x1="60" y1="116" x2="60" y2="140" stroke="#B85D4F" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="55" y1="117" x2="52" y2="136" stroke="#B85D4F" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+          <line x1="65" y1="117" x2="68" y2="136" stroke="#B85D4F" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+        </svg>
+      </div>
+      <h1 class="menu-zh">乐夜</h1>
+      <p class="menu-en">Lè Yè</p>
+      <p class="menu-tagline">Chinese Radical Match-3 · Bedtime Edition</p>
+      <div class="menu-progress-pill" id="menu-progress-pill">
+        <span id="menu-lanterns-stat">0/12 Lanterns</span>
+        <span class="menu-stat-dot" aria-hidden="true">·</span>
+        <span id="menu-stars-stat" class="menu-stars-stat">★ 0/36</span>
+        <span class="menu-stat-dot" aria-hidden="true">·</span>
+        <span id="menu-chars-stat">0/157 Hanzi</span>
+      </div>
+    </div>
+
+    <nav class="menu-actions" aria-label="Main actions">
+      <button id="btn-menu-play" class="menu-btn-primary" type="button">
+        <span id="menu-play-label" class="menu-play-label">Begin · 开始</span>
+        <span id="menu-play-sub" class="menu-play-sub">W1 · L1 · Stream &amp; Grove</span>
+      </button>
+
+      <div class="menu-btn-row">
+        <button id="btn-menu-worlds" class="menu-btn-card" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4H11v16H6.5A2.5 2.5 0 0 0 4 22V6.5Z"/>
+            <path d="M20 6.5A2.5 2.5 0 0 0 17.5 4H13v16h4.5a2.5 2.5 0 0 1 2.5 2V6.5Z"/>
+          </svg>
+          <span class="menu-card-title">Worlds</span>
+          <span class="menu-card-sub">4 Worlds</span>
+        </button>
+
+        <button id="btn-menu-collection" class="menu-btn-card" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/>
+            <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/>
+            <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/>
+            <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/>
+          </svg>
+          <span class="menu-card-title">Collection</span>
+          <span id="menu-collection-sub" class="menu-card-sub">0 / 157</span>
+        </button>
+      </div>
+
+      <button id="btn-menu-tutorial" class="menu-btn-outline" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M9.6 9.3a2.6 2.6 0 0 1 5 .8c0 1.7-2.6 2.1-2.6 3.7"/>
+          <circle cx="12" cy="16.8" r="0.65" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>How to Play</span>
+      </button>
+    </nav>
+
+    <div class="menu-footer">
+      <div class="menu-prefs">
+        <button id="btn-menu-hints" class="menu-pref-btn" type="button" aria-pressed="true">
+          <svg class="pref-icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5-9.5-6.5-9.5-6.5Z"/>
+            <circle cx="12" cy="12" r="2.6" fill="currentColor" fill-opacity="0.25"/>
+          </svg>
+          <svg class="pref-icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17.9 17.9A10.1 10.1 0 0 1 12 19.5c-6 0-9.5-7.5-9.5-7.5a17.7 17.7 0 0 1 4.1-5"/>
+            <line x1="3.5" y1="3.5" x2="20.5" y2="20.5"/>
+          </svg>
+          <span id="menu-hints-label">Guided: On</span>
+        </button>
+
+        <button id="btn-menu-mute" class="menu-pref-btn" type="button" aria-pressed="false">
+          <svg class="pref-icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5.5 6.5 9.2H3.5v5.6h3L11 18.5v-13Z"/>
+            <path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/>
+          </svg>
+          <svg class="pref-icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5.5 6.5 9.2H3.5v5.6h3L11 18.5v-13Z"/>
+            <line x1="16" y1="9.5" x2="21" y2="14.5"/>
+            <line x1="21" y1="9.5" x2="16" y2="14.5"/>
+          </svg>
+          <span id="menu-mute-label">Sound: On</span>
+        </button>
+      </div>
+      <p class="menu-whisper">No timers · No fail states · Play at your own pace</p>
+    </div>
+  </section>
+
+  <!-- Worlds & Collection Slide-Up Drawer -->
+  <div id="drawer-overlay" class="overlay drawer-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-drawer></div>
+    <section class="drawer-sheet" role="dialog" aria-modal="true" aria-labelledby="drawer-heading">
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <h2 id="drawer-heading" class="sr-only">Worlds and Character Collection</h2>
+        <div class="segmented-tabs" role="tablist">
+          <button id="tab-worlds" class="tab-btn is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-worlds">
+            Worlds
+          </button>
+          <button id="tab-collection" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-collection">
+            Collection
+          </button>
+        </div>
+        <button id="btn-close-drawer" class="icon-btn drawer-close" type="button" aria-label="Close drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div id="panel-worlds" class="drawer-panel" role="tabpanel" aria-labelledby="tab-worlds"></div>
+        <div id="panel-collection" class="drawer-panel" role="tabpanel" aria-labelledby="tab-collection" hidden></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Gentle Lantern-Glow Level Celebration -->
+  <div id="celebration-overlay" class="overlay celebration-overlay" aria-hidden="true">
+    <div class="overlay-backdrop"></div>
+    <section class="celebration-card" role="dialog" aria-modal="true" aria-labelledby="celebration-title">
+      <div class="celebration-lantern" aria-hidden="true">
+        <svg viewBox="0 0 120 148" fill="none">
+          <defs>
+            <radialGradient id="celebGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#E8C273" stop-opacity="0.45"/>
+              <stop offset="55%" stop-color="#B85D4F" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#111518" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="celebBody" cx="50%" cy="46%" r="52%">
+              <stop offset="0%" stop-color="#E4BF76" stop-opacity="0.92"/>
+              <stop offset="52%" stop-color="#C8745B" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#8B4338" stop-opacity="0.95"/>
+            </radialGradient>
+          </defs>
+          <circle cx="60" cy="68" r="56" fill="url(#celebGlow)"/>
+          <line x1="60" y1="4" x2="60" y2="26" stroke="#C8A252" stroke-width="2" stroke-opacity="0.7"/>
+          <rect x="44" y="25" width="32" height="7" rx="3" fill="#B85D4F" stroke="#C8A252" stroke-width="1.2"/>
+          <rect x="26" y="32" width="68" height="70" rx="30" fill="url(#celebBody)" stroke="#C8A252" stroke-width="2"/>
+          <path d="M44 35 Q36 67 44 99" stroke="#5E2D24" stroke-width="1.1" stroke-opacity="0.28" fill="none"/>
+          <path d="M76 35 Q84 67 76 99" stroke="#5E2D24" stroke-width="1.1" stroke-opacity="0.28" fill="none"/>
+          <text x="60" y="69" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="28" font-weight="700" fill="#2A1A14" opacity="0.88">夜</text>
+          <rect x="44" y="102" width="32" height="7" rx="3" fill="#B85D4F" stroke="#C8A252" stroke-width="1.2"/>
+          <circle cx="60" cy="113" r="3" fill="#C8A252"/>
+          <line x1="60" y1="116" x2="60" y2="140" stroke="#B85D4F" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="55" y1="117" x2="52" y2="136" stroke="#B85D4F" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+          <line x1="65" y1="117" x2="68" y2="136" stroke="#B85D4F" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+        </svg>
+      </div>
+
+      <h2 id="celebration-title" class="celebration-title">Lantern Lit <span class="celebration-zh">· 灯亮了</span></h2>
+      <p id="celebration-subtitle" class="celebration-subtitle">A warm glow drifts over the water.</p>
+
+      <div id="celebration-stars" class="celebration-stars" aria-label="Stars earned"></div>
+
+      <div class="celebration-score-box" aria-label="Stage score summary">
+        <div class="celebration-score-main">
+          <span class="celebration-score-label">Stage Score</span>
+          <span id="celebration-score-value" class="celebration-score-value">0</span>
+          <span id="celebration-best-badge" class="celebration-best-badge">Best: 0</span>
+        </div>
+        <div class="celebration-score-stats">
+          <span id="celebration-moves-stat" class="celeb-stat-chip">0 Moves</span>
+          <span id="celebration-combo-stat" class="celeb-stat-chip">Best Combo ×1</span>
+          <span id="celebration-special-stat" class="celeb-stat-chip">Specials 0</span>
+        </div>
+      </div>
+
+      <div id="celebration-words" class="celebration-words" aria-label="Characters matched this level"></div>
+
+      <div class="celebration-actions">
+        <button id="btn-next-level" class="btn-primary" type="button">Next Lantern</button>
+        <div class="celebration-sub-actions">
+          <button id="btn-replay-level" class="btn-secondary" type="button">Stay &amp; Replay</button>
+          <button id="btn-celeb-menu" class="btn-secondary" type="button">Main Menu</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Cozy 4-Step How to Play Tutorial -->
+  <div id="tutorial-overlay" class="overlay tutorial-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-tutorial></div>
+    <section class="tutorial-card" role="dialog" aria-modal="true" aria-labelledby="tutorial-heading">
+      <div class="tutorial-top-bar">
+        <span id="tutorial-step-label" class="tutorial-step-label">1 / 4 · How to Play</span>
+        <button id="btn-close-tutorial" class="icon-btn tutorial-close" type="button" aria-label="Close tutorial">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <h2 id="tutorial-heading" class="sr-only">How to play Lè Yè</h2>
+
+      <div id="tutorial-viewport" class="tutorial-viewport">
+        <!-- Slide 0: Match by Radical (Interactive) -->
+        <article class="tutorial-slide is-active" data-step="0">
+          <h3 class="tut-title">Match by Radical <span class="tut-zh">· 部首</span></h3>
+          <div class="tut-visual-box">
+            <div id="tut-practice-row" class="tut-demo-row" aria-label="Interactive practice swap row"></div>
+            <p id="tut-practice-hint" class="tut-practice-hint">Try it: tap or drag 本 and 洗 to swap</p>
+          </div>
+          <p class="tut-body">
+            Swap two neighboring tiles to line up <strong>3 or more</strong> characters sharing the same radical family — like <strong>河</strong>, <strong>海</strong>, and <strong>洗</strong> under <strong>氵 Water</strong>.
+          </p>
+        </article>
+
+        <!-- Slide 1: Special Lanterns -->
+        <article class="tutorial-slide" data-step="1" hidden>
+          <h3 class="tut-title">Forge Lanterns <span class="tut-zh">· 灵灯</span></h3>
+          <div class="tut-visual-box tut-specials-visual">
+            <div class="tut-special-item">
+              <div class="tut-mini-tile is-pure-row" style="--rad-color:#4FA8E8" aria-hidden="true">
+                <span class="special-beam-track"></span>
+                <span class="special-rad-pip"></span>
+                <svg class="special-arrow left" viewBox="0 0 10 12" fill="currentColor"><path d="M8.5 1 2 6l6.5 5z"/></svg>
+                <span class="tut-pure-glyph">氵</span>
+                <svg class="special-arrow right" viewBox="0 0 10 12" fill="currentColor"><path d="M1.5 1 8 6l-6.5 5z"/></svg>
+              </div>
+              <div class="tut-special-text">
+                <div class="tut-special-name">Match 4 · Pure Radical</div>
+                <div class="tut-special-desc">Glowing gold tile with arrows — clears its full row or column.</div>
+              </div>
+            </div>
+            <div class="tut-special-item">
+              <div class="tut-mini-tile is-lantern" aria-hidden="true">
+                <svg class="tut-lantern-svg" viewBox="0 0 48 52" fill="none">
+                  <defs>
+                    <radialGradient id="tutLanternGrad" cx="50%" cy="46%" r="54%">
+                      <stop offset="0%" stop-color="#FFE8A3"/>
+                      <stop offset="50%" stop-color="#D96B52"/>
+                      <stop offset="100%" stop-color="#8B2E26"/>
+                    </radialGradient>
+                  </defs>
+                  <path d="M7 9l1.2 2.8L11 13l-2.8 1.2L7 17l-1.2-2.8L3 13l2.8-1.2z" fill="#FFE69B"/>
+                  <path d="M41 7l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z" fill="#FFD97D"/>
+                  <path d="M40 37l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z" fill="#FFE69B" opacity="0.9"/>
+                  <path d="M8 38l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z" fill="#FFD97D" opacity="0.85"/>
+                  <line x1="24" y1="1.5" x2="24" y2="8.5" stroke="#FAD97E" stroke-width="1.8" stroke-linecap="round"/>
+                  <rect x="16.5" y="7.5" width="15" height="4" rx="1.6" fill="#FAD97E"/>
+                  <rect x="8.5" y="11.5" width="31" height="27.5" rx="13.5" fill="url(#tutLanternGrad)" stroke="#FFE6A3" stroke-width="1.8"/>
+                  <path d="M17.5 13 Q13.5 25.5 17.5 37.5" stroke="#5A2018" stroke-width="0.9" stroke-opacity="0.32"/>
+                  <path d="M30.5 13 Q34.5 25.5 30.5 37.5" stroke="#5A2018" stroke-width="0.9" stroke-opacity="0.32"/>
+                  <text x="24" y="26.2" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="17" font-weight="700" fill="#2A120E" opacity="0.9">灯</text>
+                  <rect x="16.5" y="39" width="15" height="4" rx="1.6" fill="#FAD97E"/>
+                  <line x1="24" y1="43" x2="24" y2="50" stroke="#E85D56" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="tut-special-text">
+                <div class="tut-special-name">Match 5 or L / T · Lantern Wildcard</div>
+                <div class="tut-special-desc">Swap with any tile to clear every character of that radical.</div>
+              </div>
+            </div>
+          </div>
+          <p class="tut-body">
+            Bigger patterns weave soft golden light onto the board, chaining through goals with gentle chimes.
+          </p>
+        </article>
+
+        <!-- Slide 2: Guided vs Focus Mode -->
+        <article class="tutorial-slide" data-step="2" hidden>
+          <h3 class="tut-title">Your Bedtime Pace <span class="tut-zh">· 明暗</span></h3>
+          <div class="tut-visual-box tut-modes-visual">
+            <div class="tut-mode-card">
+              <div class="tut-mini-tile is-guided" style="--rad-color:#4CC47A" aria-hidden="true">
+                <span class="tut-mini-tag">木</span>
+                <span class="tut-mini-char">树</span>
+              </div>
+              <div class="tut-mode-label">Guided · On</div>
+              <div class="tut-mode-desc">Muted borders &amp; corner radical tags</div>
+            </div>
+            <div class="tut-mode-card">
+              <div class="tut-mini-tile is-focus" aria-hidden="true">
+                <span class="tut-mini-char">树</span>
+              </div>
+              <div class="tut-mode-label">Focus · Off</div>
+              <div class="tut-mode-desc">Uniform ink border; reveals on tap</div>
+            </div>
+          </div>
+          <p class="tut-body">
+            Tap the <strong>eye icon</strong> in the top bar anytime to switch between relaxed color cues and pure character recognition.
+          </p>
+        </article>
+
+        <!-- Slide 3: Listen & Wind Down -->
+        <article class="tutorial-slide" data-step="3" hidden>
+          <h3 class="tut-title">Listen &amp; Wind Down <span class="tut-zh">· 听韵</span></h3>
+          <div class="tut-visual-box tut-cozy-visual">
+            <div id="tut-sample-pill" class="tut-sample-pill">
+              <div class="pill-info-group">
+                <span class="pill-char">河</span>
+                <span class="pill-divider" aria-hidden="true">·</span>
+                <span class="pill-pinyin">hé</span>
+                <span class="pill-divider" aria-hidden="true">·</span>
+                <span class="pill-meaning">river</span>
+                <span class="pill-radical-badge" style="--pill-rad-color:#4FA8E8">氵 Water</span>
+              </div>
+              <button id="btn-tut-speak" class="pill-speak-btn is-compact" type="button" aria-label="Listen to sample pronunciation" title="Listen to pronunciation">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M11 5.2 6.4 9H3.5v6h2.9L11 18.8V5.2Z" fill="currentColor" fill-opacity="0.18"/>
+                  <path d="M15 8.5a4.9 4.9 0 0 1 0 7"/>
+                  <path d="M18.2 5.7a8.9 8.9 0 0 1 0 12.6"/>
+                </svg>
+              </button>
+            </div>
+            <div class="tut-goal-preview">
+              <span class="goal-chip-left">
+                <span class="goal-chip-glyph" style="color:#C8A252">氵</span>
+                <span class="goal-chip-name">Water</span>
+              </span>
+              <span class="tut-goal-lit">10/10 · Lit</span>
+            </div>
+          </div>
+          <p class="tut-body">
+            Tap any character to view its pinyin &amp; meaning, then tap the <strong>speaker button</strong> whenever you want to hear its Mandarin pronunciation. There are <strong>no timers, move limits, or fail states</strong> — pause whenever you feel sleepy.
+          </p>
+        </article>
+      </div>
+
+      <div class="tutorial-dots" role="tablist" aria-label="Tutorial steps">
+        <button class="tutorial-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Step 1" data-tut-dot="0"></button>
+        <button class="tutorial-dot" type="button" role="tab" aria-selected="false" aria-label="Step 2" data-tut-dot="1"></button>
+        <button class="tutorial-dot" type="button" role="tab" aria-selected="false" aria-label="Step 3" data-tut-dot="2"></button>
+        <button class="tutorial-dot" type="button" role="tab" aria-selected="false" aria-label="Step 4" data-tut-dot="3"></button>
+      </div>
+
+      <div class="tutorial-actions">
+        <button id="btn-tut-prev" class="btn-secondary" type="button">Skip</button>
+        <button id="btn-tut-next" class="btn-primary" type="button">Next</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- First-Time Special Tile / Obstacle Discovery Popup Card -->
+  <div id="special-intro-overlay" class="overlay special-intro-overlay" aria-hidden="true">
+    <div class="overlay-backdrop" data-close-special-intro></div>
+    <section class="special-intro-card" role="dialog" aria-modal="true" aria-labelledby="special-intro-title">
+      <span id="special-intro-eyebrow" class="special-intro-eyebrow">New Special Tile · 灵灯初现</span>
+      <div class="special-intro-hero">
+        <div id="special-intro-specimen" class="special-intro-specimen" aria-hidden="true"></div>
+      </div>
+      <h2 id="special-intro-title" class="special-intro-title">Pure Radical</h2>
+      <div id="special-intro-forged" class="special-intro-forged">Matched 4 in a row</div>
+
+      <div class="special-intro-details">
+        <div class="special-intro-row">
+          <span id="special-intro-tag-1" class="special-intro-tag">Look for</span>
+          <p id="special-intro-look" class="special-intro-text"></p>
+        </div>
+        <div class="special-intro-row">
+          <span id="special-intro-tag-2" class="special-intro-tag">Power</span>
+          <p id="special-intro-effect" class="special-intro-text"></p>
+        </div>
+      </div>
+
+      <div id="special-intro-tip" class="special-intro-tip">
+        Chain a <strong>2× combo</strong> into a special blast for <strong>1.5× bonus points</strong>!
+      </div>
+
+      <button id="btn-close-special-intro" class="btn-primary" type="button">Got It · 知道了</button>
+    </section>
+  </div>
+
+  <!-- 30-Second AFK Companion Bear (Stays until tapped) -->
+  <div id="bear-afk-overlay" class="overlay bear-afk-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Still awake? Tap anywhere to keep playing">
+    <div class="bear-afk-backdrop"></div>
+    <div class="bear-afk-stage">
+      <div class="bear-afk-bubble">
+        <div class="bear-afk-title">Still awake? <span class="bear-zh">· 还在吗？</span></div>
+        <div class="bear-afk-sub">Tap anywhere to keep playing</div>
+      </div>
+      <div class="bear-afk-motes" aria-hidden="true">
+        <span class="afk-mote m1">🌙</span>
+        <span class="afk-mote m2">✦</span>
+        <span class="afk-mote m3">zZ</span>
+      </div>
+      <div class="bear-afk-figure">
+        <img id="bear-afk-img" class="bear-afk-img" alt="Cute bear waiting for you" draggable="false">
+        <div class="bear-floor-shadow" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- World Complete Transition Bear & Game Complete Victory Bear -->
+  <div id="bear-scene-overlay" class="overlay bear-scene-overlay" data-scene="world" aria-hidden="true">
+    <div class="overlay-backdrop"></div>
+    <div id="bear-confetti-layer" class="bear-confetti-layer" aria-hidden="true"></div>
+    <section class="bear-scene-card" role="dialog" aria-modal="true" aria-labelledby="bear-scene-title">
+      <span id="bear-scene-eyebrow" class="bear-scene-eyebrow">World Complete · 境界通关</span>
+
+      <div class="bear-scene-stage">
+        <div class="bear-scene-halo" aria-hidden="true"></div>
+        <img id="bear-scene-img" class="bear-scene-img" alt="Celebrating bear" draggable="false">
+        <div class="bear-floor-shadow is-scene" aria-hidden="true"></div>
+      </div>
+
+      <h2 id="bear-scene-title" class="bear-scene-title">World Cleared!</h2>
+      <p id="bear-scene-subtitle" class="bear-scene-subtitle">Ready for the next lantern courtyard.</p>
+
+      <!-- World Transition Bridge (shown on World Complete) -->
+      <div id="bear-world-bridge" class="bear-world-bridge">
+        <div class="bridge-route">
+          <span id="bear-from-world" class="bridge-node is-done">W1</span>
+          <span class="bridge-line" aria-hidden="true">━━ ✦ ━━▶</span>
+          <span id="bear-to-world" class="bridge-node is-next">W2 · Cozy Home</span>
+        </div>
+        <div id="bear-next-zh" class="bridge-next-zh">温馨庭院</div>
+        <div id="bear-next-radicals" class="bridge-radicals"></div>
+      </div>
+
+      <!-- Grand Victory Stats (shown on Game Complete) -->
+      <div id="bear-victory-stats" class="bear-victory-stats" hidden>
+        <div class="victory-stat-tile">
+          <span id="victory-lanterns-val" class="victory-stat-num">12/12</span>
+          <span class="victory-stat-lbl">Lanterns</span>
+        </div>
+        <div class="victory-stat-tile">
+          <span id="victory-stars-val" class="victory-stat-num">★ 0/36</span>
+          <span class="victory-stat-lbl">Stars</span>
+        </div>
+        <div class="victory-stat-tile">
+          <span id="victory-hanzi-val" class="victory-stat-num">0/157</span>
+          <span class="victory-stat-lbl">Hanzi</span>
+        </div>
+      </div>
+
+      <!-- Compact Stage Score & Stars Strip -->
+      <div class="bear-scene-metrics">
+        <div id="bear-scene-stars" class="bear-scene-stars" aria-label="Stage stars"></div>
+        <div class="bear-scene-score-wrap">
+          <span id="bear-scene-score" class="bear-scene-score">0</span>
+          <span id="bear-scene-best-badge" class="celebration-best-badge">Best: 0</span>
+        </div>
+      </div>
+
+      <div class="celebration-actions">
+        <button id="btn-bear-scene-primary" class="btn-primary" type="button">Enter World 2 →</button>
+        <div class="celebration-sub-actions">
+          <button id="btn-bear-scene-replay" class="btn-secondary" type="button">Replay Stage</button>
+          <button id="btn-bear-scene-menu" class="btn-secondary" type="button">Main Menu</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

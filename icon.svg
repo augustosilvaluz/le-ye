@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="lanternGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#4A3321" stop-opacity="0.95"/>
+      <stop offset="36%" stop-color="#28201B" stop-opacity="0.88"/>
+      <stop offset="76%" stop-color="#14181C" stop-opacity="0.98"/>
+      <stop offset="100%" stop-color="#111518" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="bodyGlow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#33281F" stop-opacity="0.96"/>
+      <stop offset="65%" stop-color="#1E2226" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#181D22" stop-opacity="0.98"/>
+    </radialGradient>
+    <linearGradient id="mtnFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D252C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#111518" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161C22" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0F1316" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed midnight ink background -->
+  <rect width="512" height="512" fill="#111518"/>
+  <rect width="512" height="512" fill="url(#lanternGlow)"/>
+
+  <!-- Subtle distant crescent moon well clear of the lantern -->
+  <path d="M412 66 A22 22 0 1 0 434 98 A17 17 0 1 1 412 66 Z" fill="#C8A252" opacity="0.48"/>
+
+  <!-- Subtle misty ink-wash mountains -->
+  <path d="M0 374 Q64 318 142 352 Q218 386 292 334 Q370 286 442 340 Q480 366 512 350 L512 512 L0 512 Z" fill="url(#mtnFar)"/>
+  <path d="M0 418 Q98 366 184 404 Q264 438 358 390 Q438 350 512 398 L512 512 L0 512 Z" fill="url(#mtnNear)"/>
+
+  <!-- Hanging lantern cord & finial -->
+  <line x1="256" y1="48" x2="256" y2="100" stroke="#C8A252" stroke-width="3.5" stroke-opacity="0.7"/>
+  <rect x="216" y="96" width="80" height="15" rx="6" fill="#B85D4F" stroke="#C8A252" stroke-width="2" stroke-opacity="0.78"/>
+
+  <!-- Lantern seal frame -->
+  <rect x="118" y="114" width="276" height="260" rx="56" fill="url(#bodyGlow)" stroke="#C8A252" stroke-width="5" stroke-opacity="0.88"/>
+  <rect x="128" y="124" width="256" height="240" rx="46" fill="none" stroke="#B85D4F" stroke-width="2" stroke-opacity="0.55"/>
+  <rect x="138" y="134" width="236" height="220" rx="38" fill="none" stroke="#C8A252" stroke-width="1.4" stroke-opacity="0.28"/>
+
+  <!-- Bottom lantern finial & silk tassel -->
+  <rect x="216" y="376" width="80" height="15" rx="6" fill="#B85D4F" stroke="#C8A252" stroke-width="2" stroke-opacity="0.78"/>
+  <line x1="256" y1="391" x2="256" y2="442" stroke="#B85D4F" stroke-width="5" stroke-linecap="round"/>
+  <line x1="246" y1="399" x2="241" y2="436" stroke="#B85D4F" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.78"/>
+  <line x1="266" y1="399" x2="271" y2="436" stroke="#B85D4F" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.78"/>
+  <circle cx="256" cy="399" r="6" fill="#C8A252" opacity="0.9"/>
+
+  <!-- Centered calligraphy-serif 乐夜 -->
+  <text x="256" y="228" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, STSong, Noto Serif CJK SC, Noto Serif SC, serif" font-size="108" font-weight="700" fill="#EFE6D5" letter-spacing="6">乐夜</text>
+
+  <!-- Subtle cinnabar chop seal -->
+  <rect x="241" y="302" width="30" height="30" rx="6" fill="#B85D4F" opacity="0.9"/>
+  <text x="256" y="317" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="16" font-weight="700" fill="#EFE6D5">乐</text>
+</svg>

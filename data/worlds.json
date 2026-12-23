@@ -1,0 +1,2227 @@
+{
+  "worlds": [
+    {
+      "id": "nature",
+      "index": 0,
+      "title": "Nature & Elements",
+      "zhTitle": "山水自然",
+      "subtitle": "Streams, groves, embers, earth, and misty peaks",
+      "radicals": [
+        {
+          "id": "water",
+          "symbol": "氵",
+          "display": "氵",
+          "variants": [
+            "氵"
+          ],
+          "pinyin": "shuǐ",
+          "name": "Water",
+          "color": "#4FA8E8"
+        },
+        {
+          "id": "wood",
+          "symbol": "木",
+          "display": "木",
+          "variants": [
+            "木"
+          ],
+          "pinyin": "mù",
+          "name": "Wood",
+          "color": "#4CC47A"
+        },
+        {
+          "id": "fire",
+          "symbol": "火",
+          "display": "火/灬",
+          "variants": [
+            "火",
+            "灬"
+          ],
+          "pinyin": "huǒ",
+          "name": "Fire",
+          "color": "#E85D56"
+        },
+        {
+          "id": "earth",
+          "symbol": "土",
+          "display": "土",
+          "variants": [
+            "土"
+          ],
+          "pinyin": "tǔ",
+          "name": "Earth",
+          "color": "#EAB844"
+        },
+        {
+          "id": "mountain",
+          "symbol": "山",
+          "display": "山",
+          "variants": [
+            "山"
+          ],
+          "pinyin": "shān",
+          "name": "Mountain",
+          "color": "#B97AE8"
+        }
+      ],
+      "characters": [
+        {
+          "char": "汉",
+          "pinyin": "hàn",
+          "meaning": "Chinese",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 1
+        },
+        {
+          "char": "没",
+          "pinyin": "méi",
+          "meaning": "not have",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 1
+        },
+        {
+          "char": "洗",
+          "pinyin": "xǐ",
+          "meaning": "wash",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 2
+        },
+        {
+          "char": "河",
+          "pinyin": "hé",
+          "meaning": "river",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 2
+        },
+        {
+          "char": "海",
+          "pinyin": "hǎi",
+          "meaning": "sea",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 2
+        },
+        {
+          "char": "泳",
+          "pinyin": "yǒng",
+          "meaning": "swim",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 2
+        },
+        {
+          "char": "湖",
+          "pinyin": "hú",
+          "meaning": "lake",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 3
+        },
+        {
+          "char": "清",
+          "pinyin": "qīng",
+          "meaning": "clear",
+          "radical": "氵",
+          "radicalId": "water",
+          "hsk": 3
+        },
+        {
+          "char": "本",
+          "pinyin": "běn",
+          "meaning": "root / book",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 1
+        },
+        {
+          "char": "杯",
+          "pinyin": "bēi",
+          "meaning": "cup",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 1
+        },
+        {
+          "char": "桌",
+          "pinyin": "zhuō",
+          "meaning": "table",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 1
+        },
+        {
+          "char": "椅",
+          "pinyin": "yǐ",
+          "meaning": "chair",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 1
+        },
+        {
+          "char": "果",
+          "pinyin": "guǒ",
+          "meaning": "fruit",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 1
+        },
+        {
+          "char": "树",
+          "pinyin": "shù",
+          "meaning": "tree",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 3
+        },
+        {
+          "char": "林",
+          "pinyin": "lín",
+          "meaning": "forest",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 3
+        },
+        {
+          "char": "桥",
+          "pinyin": "qiáo",
+          "meaning": "bridge",
+          "radical": "木",
+          "radicalId": "wood",
+          "hsk": 3
+        },
+        {
+          "char": "热",
+          "pinyin": "rè",
+          "meaning": "warm / hot",
+          "radical": "灬",
+          "radicalId": "fire",
+          "hsk": 1
+        },
+        {
+          "char": "点",
+          "pinyin": "diǎn",
+          "meaning": "dot / o'clock",
+          "radical": "灬",
+          "radicalId": "fire",
+          "hsk": 1
+        },
+        {
+          "char": "火",
+          "pinyin": "huǒ",
+          "meaning": "fire",
+          "radical": "火",
+          "radicalId": "fire",
+          "hsk": 2
+        },
+        {
+          "char": "灯",
+          "pinyin": "dēng",
+          "meaning": "lantern",
+          "radical": "火",
+          "radicalId": "fire",
+          "hsk": 3
+        },
+        {
+          "char": "烧",
+          "pinyin": "shāo",
+          "meaning": "burn / cook",
+          "radical": "火",
+          "radicalId": "fire",
+          "hsk": 3
+        },
+        {
+          "char": "照",
+          "pinyin": "zhào",
+          "meaning": "shine",
+          "radical": "灬",
+          "radicalId": "fire",
+          "hsk": 3
+        },
+        {
+          "char": "煮",
+          "pinyin": "zhǔ",
+          "meaning": "simmer",
+          "radical": "灬",
+          "radicalId": "fire",
+          "hsk": 3
+        },
+        {
+          "char": "烟",
+          "pinyin": "yān",
+          "meaning": "smoke / mist",
+          "radical": "火",
+          "radicalId": "fire",
+          "hsk": 3
+        },
+        {
+          "char": "坐",
+          "pinyin": "zuò",
+          "meaning": "sit",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 1
+        },
+        {
+          "char": "块",
+          "pinyin": "kuài",
+          "meaning": "piece",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 1
+        },
+        {
+          "char": "地",
+          "pinyin": "dì",
+          "meaning": "earth / ground",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 2
+        },
+        {
+          "char": "场",
+          "pinyin": "chǎng",
+          "meaning": "field",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 2
+        },
+        {
+          "char": "城",
+          "pinyin": "chéng",
+          "meaning": "city",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 3
+        },
+        {
+          "char": "坏",
+          "pinyin": "huài",
+          "meaning": "broken",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 3
+        },
+        {
+          "char": "墙",
+          "pinyin": "qiáng",
+          "meaning": "wall",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 3
+        },
+        {
+          "char": "坡",
+          "pinyin": "pō",
+          "meaning": "slope",
+          "radical": "土",
+          "radicalId": "earth",
+          "hsk": 3
+        },
+        {
+          "char": "岁",
+          "pinyin": "suì",
+          "meaning": "year of age",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 1
+        },
+        {
+          "char": "山",
+          "pinyin": "shān",
+          "meaning": "mountain",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 2
+        },
+        {
+          "char": "岛",
+          "pinyin": "dǎo",
+          "meaning": "island",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 3
+        },
+        {
+          "char": "峰",
+          "pinyin": "fēng",
+          "meaning": "peak",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 3
+        },
+        {
+          "char": "岸",
+          "pinyin": "àn",
+          "meaning": "shore",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 3
+        },
+        {
+          "char": "峡",
+          "pinyin": "xiá",
+          "meaning": "gorge",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 3
+        },
+        {
+          "char": "岭",
+          "pinyin": "lǐng",
+          "meaning": "ridge",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 3
+        },
+        {
+          "char": "岩",
+          "pinyin": "yán",
+          "meaning": "rock / cliff",
+          "radical": "山",
+          "radicalId": "mountain",
+          "hsk": 3
+        }
+      ],
+      "levels": [
+        {
+          "id": "nature-1",
+          "number": 1,
+          "title": "Stream & Grove",
+          "zhTitle": "初灯",
+          "activeRadicals": [
+            "water",
+            "wood",
+            "fire",
+            "earth"
+          ],
+          "charsPerRadical": 3,
+          "goals": [
+            {
+              "radicalId": "water",
+              "target": 10
+            },
+            {
+              "radicalId": "wood",
+              "target": 10
+            }
+          ],
+          "par": {
+            "three": 16,
+            "two": 22
+          }
+        },
+        {
+          "id": "nature-2",
+          "number": 2,
+          "title": "Ember & Stone",
+          "zhTitle": "暖石",
+          "activeRadicals": [
+            "water",
+            "wood",
+            "fire",
+            "earth",
+            "mountain"
+          ],
+          "charsPerRadical": 5,
+          "goals": [
+            {
+              "radicalId": "fire",
+              "target": 12
+            },
+            {
+              "radicalId": "earth",
+              "target": 12
+            }
+          ],
+          "par": {
+            "three": 18,
+            "two": 25
+          }
+        },
+        {
+          "id": "nature-3",
+          "number": 3,
+          "title": "Misty Peaks",
+          "zhTitle": "雾峰",
+          "activeRadicals": [
+            "water",
+            "wood",
+            "fire",
+            "earth",
+            "mountain"
+          ],
+          "charsPerRadical": 8,
+          "goals": [
+            {
+              "obstacle": "ink",
+              "target": 6
+            },
+            {
+              "radicalId": "water",
+              "target": 10
+            },
+            {
+              "radicalId": "mountain",
+              "target": 10
+            }
+          ],
+          "par": {
+            "three": 20,
+            "two": 28
+          },
+          "obstacles": {
+            "ink": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "index": 1,
+      "title": "Cozy Home",
+      "zhTitle": "温馨庭院",
+      "subtitle": "Quiet eaves, wooden doors, warm beds, and soft curtains",
+      "radicals": [
+        {
+          "id": "roof",
+          "symbol": "宀",
+          "display": "宀",
+          "variants": [
+            "宀"
+          ],
+          "pinyin": "mián",
+          "name": "Roof",
+          "color": "#4FA8E8"
+        },
+        {
+          "id": "door",
+          "symbol": "门",
+          "display": "门",
+          "variants": [
+            "门"
+          ],
+          "pinyin": "mén",
+          "name": "Door",
+          "color": "#4CC47A"
+        },
+        {
+          "id": "shelter",
+          "symbol": "广",
+          "display": "广",
+          "variants": [
+            "广"
+          ],
+          "pinyin": "guǎng",
+          "name": "Shelter",
+          "color": "#E85D56"
+        },
+        {
+          "id": "household",
+          "symbol": "户",
+          "display": "户",
+          "variants": [
+            "户"
+          ],
+          "pinyin": "hù",
+          "name": "Household",
+          "color": "#EAB844"
+        },
+        {
+          "id": "cloth",
+          "symbol": "巾",
+          "display": "巾",
+          "variants": [
+            "巾"
+          ],
+          "pinyin": "jīn",
+          "name": "Cloth",
+          "color": "#B97AE8"
+        }
+      ],
+      "characters": [
+        {
+          "char": "家",
+          "pinyin": "jiā",
+          "meaning": "home",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 1
+        },
+        {
+          "char": "字",
+          "pinyin": "zì",
+          "meaning": "character",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 1
+        },
+        {
+          "char": "客",
+          "pinyin": "kè",
+          "meaning": "guest",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 1
+        },
+        {
+          "char": "安",
+          "pinyin": "ān",
+          "meaning": "peaceful",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 2
+        },
+        {
+          "char": "完",
+          "pinyin": "wán",
+          "meaning": "finish",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 2
+        },
+        {
+          "char": "室",
+          "pinyin": "shì",
+          "meaning": "room",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 2
+        },
+        {
+          "char": "宁",
+          "pinyin": "níng",
+          "meaning": "tranquil",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 3
+        },
+        {
+          "char": "宿",
+          "pinyin": "sù",
+          "meaning": "stay the night",
+          "radical": "宀",
+          "radicalId": "roof",
+          "hsk": 3
+        },
+        {
+          "char": "门",
+          "pinyin": "mén",
+          "meaning": "door",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 2
+        },
+        {
+          "char": "问",
+          "pinyin": "wèn",
+          "meaning": "ask",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 2
+        },
+        {
+          "char": "间",
+          "pinyin": "jiān",
+          "meaning": "room / between",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 2
+        },
+        {
+          "char": "闻",
+          "pinyin": "wén",
+          "meaning": "hear / scent",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 3
+        },
+        {
+          "char": "闭",
+          "pinyin": "bì",
+          "meaning": "close",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 3
+        },
+        {
+          "char": "闲",
+          "pinyin": "xián",
+          "meaning": "leisurely",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 3
+        },
+        {
+          "char": "闪",
+          "pinyin": "shǎn",
+          "meaning": "flicker",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 3
+        },
+        {
+          "char": "闹",
+          "pinyin": "nào",
+          "meaning": "lively",
+          "radical": "门",
+          "radicalId": "door",
+          "hsk": 3
+        },
+        {
+          "char": "店",
+          "pinyin": "diàn",
+          "meaning": "shop / inn",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 1
+        },
+        {
+          "char": "床",
+          "pinyin": "chuáng",
+          "meaning": "bed",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 2
+        },
+        {
+          "char": "座",
+          "pinyin": "zuò",
+          "meaning": "seat",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 3
+        },
+        {
+          "char": "庭",
+          "pinyin": "tíng",
+          "meaning": "courtyard",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 3
+        },
+        {
+          "char": "底",
+          "pinyin": "dǐ",
+          "meaning": "bottom",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 3
+        },
+        {
+          "char": "度",
+          "pinyin": "dù",
+          "meaning": "degree / pass time",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 3
+        },
+        {
+          "char": "府",
+          "pinyin": "fǔ",
+          "meaning": "residence",
+          "radical": "广",
+          "radicalId": "shelter",
+          "hsk": 3
+        },
+        {
+          "char": "房",
+          "pinyin": "fáng",
+          "meaning": "house / room",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 2
+        },
+        {
+          "char": "所",
+          "pinyin": "suǒ",
+          "meaning": "place",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 2
+        },
+        {
+          "char": "户",
+          "pinyin": "hù",
+          "meaning": "household",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 3
+        },
+        {
+          "char": "扇",
+          "pinyin": "shàn",
+          "meaning": "fan / door leaf",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 3
+        },
+        {
+          "char": "扁",
+          "pinyin": "biǎn",
+          "meaning": "flat",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 3
+        },
+        {
+          "char": "启",
+          "pinyin": "qǐ",
+          "meaning": "open",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 3
+        },
+        {
+          "char": "扉",
+          "pinyin": "fēi",
+          "meaning": "wooden door",
+          "radical": "户",
+          "radicalId": "household",
+          "hsk": 3
+        },
+        {
+          "char": "市",
+          "pinyin": "shì",
+          "meaning": "market / city",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 2
+        },
+        {
+          "char": "帮",
+          "pinyin": "bāng",
+          "meaning": "help",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 2
+        },
+        {
+          "char": "常",
+          "pinyin": "cháng",
+          "meaning": "often",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 2
+        },
+        {
+          "char": "带",
+          "pinyin": "dài",
+          "meaning": "ribbon / carry",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 2
+        },
+        {
+          "char": "布",
+          "pinyin": "bù",
+          "meaning": "cloth",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 3
+        },
+        {
+          "char": "巾",
+          "pinyin": "jīn",
+          "meaning": "scarf / towel",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 3
+        },
+        {
+          "char": "帽",
+          "pinyin": "mào",
+          "meaning": "hat",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 3
+        },
+        {
+          "char": "帘",
+          "pinyin": "lián",
+          "meaning": "curtain",
+          "radical": "巾",
+          "radicalId": "cloth",
+          "hsk": 3
+        }
+      ],
+      "levels": [
+        {
+          "id": "home-1",
+          "number": 1,
+          "title": "Quiet Threshold",
+          "zhTitle": "静门",
+          "activeRadicals": [
+            "roof",
+            "door",
+            "shelter",
+            "household"
+          ],
+          "charsPerRadical": 3,
+          "goals": [
+            {
+              "obstacle": "silk",
+              "target": 4
+            },
+            {
+              "radicalId": "roof",
+              "target": 10
+            },
+            {
+              "radicalId": "door",
+              "target": 10
+            }
+          ],
+          "par": {
+            "three": 18,
+            "two": 25
+          },
+          "obstacles": {
+            "silk": [
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "id": "home-2",
+          "number": 2,
+          "title": "Courtyard Calm",
+          "zhTitle": "安庭",
+          "activeRadicals": [
+            "roof",
+            "door",
+            "shelter",
+            "household",
+            "cloth"
+          ],
+          "charsPerRadical": 5,
+          "goals": [
+            {
+              "obstacle": "silk",
+              "target": 6
+            },
+            {
+              "radicalId": "shelter",
+              "target": 12
+            },
+            {
+              "radicalId": "household",
+              "target": 12
+            }
+          ],
+          "par": {
+            "three": 20,
+            "two": 28
+          },
+          "obstacles": {
+            "silk": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          }
+        },
+        {
+          "id": "home-3",
+          "number": 3,
+          "title": "Woven Lantern",
+          "zhTitle": "纱灯",
+          "activeRadicals": [
+            "roof",
+            "door",
+            "shelter",
+            "household",
+            "cloth"
+          ],
+          "charsPerRadical": 8,
+          "goals": [
+            {
+              "obstacle": "silk",
+              "target": 6
+            },
+            {
+              "obstacle": "ink",
+              "target": 6
+            },
+            {
+              "radicalId": "cloth",
+              "target": 12
+            }
+          ],
+          "par": {
+            "three": 22,
+            "two": 30
+          },
+          "obstacles": {
+            "silk": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "ink": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "index": 2,
+      "title": "People & Heart",
+      "zhTitle": "人情心语",
+      "subtitle": "Companions, gentle feelings, quiet poems, and sleepy eyes",
+      "radicals": [
+        {
+          "id": "person",
+          "symbol": "亻",
+          "display": "亻",
+          "variants": [
+            "亻"
+          ],
+          "pinyin": "rén",
+          "name": "Person",
+          "color": "#4FA8E8"
+        },
+        {
+          "id": "woman",
+          "symbol": "女",
+          "display": "女",
+          "variants": [
+            "女"
+          ],
+          "pinyin": "nǚ",
+          "name": "Woman",
+          "color": "#4CC47A"
+        },
+        {
+          "id": "heart",
+          "symbol": "心",
+          "display": "心/忄",
+          "variants": [
+            "心",
+            "忄"
+          ],
+          "pinyin": "xīn",
+          "name": "Heart",
+          "color": "#E85D56"
+        },
+        {
+          "id": "speech",
+          "symbol": "讠",
+          "display": "讠",
+          "variants": [
+            "讠"
+          ],
+          "pinyin": "yán",
+          "name": "Speech",
+          "color": "#EAB844"
+        },
+        {
+          "id": "eye",
+          "symbol": "目",
+          "display": "目",
+          "variants": [
+            "目"
+          ],
+          "pinyin": "mù",
+          "name": "Eye",
+          "color": "#B97AE8"
+        }
+      ],
+      "characters": [
+        {
+          "char": "你",
+          "pinyin": "nǐ",
+          "meaning": "you",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 1
+        },
+        {
+          "char": "他",
+          "pinyin": "tā",
+          "meaning": "he",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 1
+        },
+        {
+          "char": "们",
+          "pinyin": "men",
+          "meaning": "plural",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 1
+        },
+        {
+          "char": "住",
+          "pinyin": "zhù",
+          "meaning": "live / stay",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 1
+        },
+        {
+          "char": "作",
+          "pinyin": "zuò",
+          "meaning": "make / work",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 1
+        },
+        {
+          "char": "休",
+          "pinyin": "xiū",
+          "meaning": "rest",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 2
+        },
+        {
+          "char": "伴",
+          "pinyin": "bàn",
+          "meaning": "companion",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 3
+        },
+        {
+          "char": "信",
+          "pinyin": "xìn",
+          "meaning": "trust / letter",
+          "radical": "亻",
+          "radicalId": "person",
+          "hsk": 3
+        },
+        {
+          "char": "好",
+          "pinyin": "hǎo",
+          "meaning": "good",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 1
+        },
+        {
+          "char": "妈",
+          "pinyin": "mā",
+          "meaning": "mom",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 1
+        },
+        {
+          "char": "她",
+          "pinyin": "tā",
+          "meaning": "she",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 1
+        },
+        {
+          "char": "姐",
+          "pinyin": "jiě",
+          "meaning": "older sister",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 1
+        },
+        {
+          "char": "妹",
+          "pinyin": "mèi",
+          "meaning": "younger sister",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 2
+        },
+        {
+          "char": "姓",
+          "pinyin": "xìng",
+          "meaning": "surname",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 2
+        },
+        {
+          "char": "如",
+          "pinyin": "rú",
+          "meaning": "like / as if",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 3
+        },
+        {
+          "char": "妙",
+          "pinyin": "miào",
+          "meaning": "wonderful",
+          "radical": "女",
+          "radicalId": "woman",
+          "hsk": 3
+        },
+        {
+          "char": "想",
+          "pinyin": "xiǎng",
+          "meaning": "think / miss",
+          "radical": "心",
+          "radicalId": "heart",
+          "hsk": 1
+        },
+        {
+          "char": "忙",
+          "pinyin": "máng",
+          "meaning": "busy",
+          "radical": "忄",
+          "radicalId": "heart",
+          "hsk": 2
+        },
+        {
+          "char": "快",
+          "pinyin": "kuài",
+          "meaning": "joyful / quick",
+          "radical": "忄",
+          "radicalId": "heart",
+          "hsk": 2
+        },
+        {
+          "char": "慢",
+          "pinyin": "màn",
+          "meaning": "slow / gentle",
+          "radical": "忄",
+          "radicalId": "heart",
+          "hsk": 2
+        },
+        {
+          "char": "思",
+          "pinyin": "sī",
+          "meaning": "ponder",
+          "radical": "心",
+          "radicalId": "heart",
+          "hsk": 2
+        },
+        {
+          "char": "懂",
+          "pinyin": "dǒng",
+          "meaning": "understand",
+          "radical": "忄",
+          "radicalId": "heart",
+          "hsk": 2
+        },
+        {
+          "char": "情",
+          "pinyin": "qíng",
+          "meaning": "feeling",
+          "radical": "忄",
+          "radicalId": "heart",
+          "hsk": 3
+        },
+        {
+          "char": "念",
+          "pinyin": "niàn",
+          "meaning": "miss / remember",
+          "radical": "心",
+          "radicalId": "heart",
+          "hsk": 3
+        },
+        {
+          "char": "请",
+          "pinyin": "qǐng",
+          "meaning": "please",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 1
+        },
+        {
+          "char": "说",
+          "pinyin": "shuō",
+          "meaning": "speak",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 1
+        },
+        {
+          "char": "话",
+          "pinyin": "huà",
+          "meaning": "words",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 1
+        },
+        {
+          "char": "读",
+          "pinyin": "dú",
+          "meaning": "read",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 1
+        },
+        {
+          "char": "谢",
+          "pinyin": "xiè",
+          "meaning": "thank",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 1
+        },
+        {
+          "char": "课",
+          "pinyin": "kè",
+          "meaning": "lesson",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 2
+        },
+        {
+          "char": "词",
+          "pinyin": "cí",
+          "meaning": "word / lyric",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 3
+        },
+        {
+          "char": "诗",
+          "pinyin": "shī",
+          "meaning": "poem",
+          "radical": "讠",
+          "radicalId": "speech",
+          "hsk": 3
+        },
+        {
+          "char": "看",
+          "pinyin": "kàn",
+          "meaning": "look",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 1
+        },
+        {
+          "char": "睡",
+          "pinyin": "shuì",
+          "meaning": "sleep",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 1
+        },
+        {
+          "char": "眼",
+          "pinyin": "yǎn",
+          "meaning": "eye",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 2
+        },
+        {
+          "char": "睛",
+          "pinyin": "jīng",
+          "meaning": "eyeball",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 2
+        },
+        {
+          "char": "真",
+          "pinyin": "zhēn",
+          "meaning": "true",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 2
+        },
+        {
+          "char": "眉",
+          "pinyin": "méi",
+          "meaning": "eyebrow",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 3
+        },
+        {
+          "char": "盼",
+          "pinyin": "pàn",
+          "meaning": "hope for",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 3
+        },
+        {
+          "char": "眠",
+          "pinyin": "mián",
+          "meaning": "slumber",
+          "radical": "目",
+          "radicalId": "eye",
+          "hsk": 3
+        }
+      ],
+      "levels": [
+        {
+          "id": "people-1",
+          "number": 1,
+          "title": "Kindred Spirits",
+          "zhTitle": "良伴",
+          "activeRadicals": [
+            "person",
+            "woman",
+            "heart",
+            "speech"
+          ],
+          "charsPerRadical": 3,
+          "goals": [
+            {
+              "obstacle": "stone",
+              "target": 4
+            },
+            {
+              "radicalId": "person",
+              "target": 10
+            },
+            {
+              "radicalId": "woman",
+              "target": 10
+            }
+          ],
+          "par": {
+            "three": 19,
+            "two": 26
+          },
+          "obstacles": {
+            "stones": [
+              [
+                2,
+                1,
+                1
+              ],
+              [
+                2,
+                4,
+                1
+              ],
+              [
+                3,
+                1,
+                1
+              ],
+              [
+                3,
+                4,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "id": "people-2",
+          "number": 2,
+          "title": "Gentle Words",
+          "zhTitle": "柔语",
+          "activeRadicals": [
+            "person",
+            "woman",
+            "heart",
+            "speech",
+            "eye"
+          ],
+          "charsPerRadical": 5,
+          "goals": [
+            {
+              "obstacle": "stone",
+              "target": 4
+            },
+            {
+              "radicalId": "heart",
+              "target": 12
+            },
+            {
+              "radicalId": "speech",
+              "target": 12
+            }
+          ],
+          "par": {
+            "three": 22,
+            "two": 30
+          },
+          "obstacles": {
+            "stones": [
+              [
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                4,
+                2
+              ],
+              [
+                3,
+                1,
+                2
+              ],
+              [
+                4,
+                3,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "id": "people-3",
+          "number": 3,
+          "title": "Drowsy Gaze",
+          "zhTitle": "安眠",
+          "activeRadicals": [
+            "person",
+            "woman",
+            "heart",
+            "speech",
+            "eye"
+          ],
+          "charsPerRadical": 8,
+          "goals": [
+            {
+              "obstacle": "stone",
+              "target": 4
+            },
+            {
+              "obstacle": "silk",
+              "target": 4
+            },
+            {
+              "radicalId": "eye",
+              "target": 12
+            }
+          ],
+          "par": {
+            "three": 24,
+            "two": 32
+          },
+          "obstacles": {
+            "stones": [
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                2
+              ],
+              [
+                3,
+                2,
+                2
+              ],
+              [
+                3,
+                3,
+                2
+              ]
+            ],
+            "silk": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "index": 3,
+      "title": "Body & Motion",
+      "zhTitle": "身行意动",
+      "subtitle": "Open hands, deep breaths, slow strolls, and calm strength",
+      "radicals": [
+        {
+          "id": "hand",
+          "symbol": "扌",
+          "display": "扌",
+          "variants": [
+            "扌"
+          ],
+          "pinyin": "shǒu",
+          "name": "Hand",
+          "color": "#4FA8E8"
+        },
+        {
+          "id": "mouth",
+          "symbol": "口",
+          "display": "口",
+          "variants": [
+            "口"
+          ],
+          "pinyin": "kǒu",
+          "name": "Mouth",
+          "color": "#4CC47A"
+        },
+        {
+          "id": "foot",
+          "symbol": "足",
+          "display": "足",
+          "variants": [
+            "足"
+          ],
+          "pinyin": "zú",
+          "name": "Foot",
+          "color": "#E85D56"
+        },
+        {
+          "id": "walk",
+          "symbol": "走",
+          "display": "走",
+          "variants": [
+            "走"
+          ],
+          "pinyin": "zǒu",
+          "name": "Walk",
+          "color": "#EAB844"
+        },
+        {
+          "id": "power",
+          "symbol": "力",
+          "display": "力",
+          "variants": [
+            "力"
+          ],
+          "pinyin": "lì",
+          "name": "Power",
+          "color": "#B97AE8"
+        }
+      ],
+      "characters": [
+        {
+          "char": "打",
+          "pinyin": "dǎ",
+          "meaning": "strike / play",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 1
+        },
+        {
+          "char": "找",
+          "pinyin": "zhǎo",
+          "meaning": "find",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 2
+        },
+        {
+          "char": "把",
+          "pinyin": "bǎ",
+          "meaning": "hold",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 2
+        },
+        {
+          "char": "拉",
+          "pinyin": "lā",
+          "meaning": "pull",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 2
+        },
+        {
+          "char": "抱",
+          "pinyin": "bào",
+          "meaning": "embrace",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 3
+        },
+        {
+          "char": "推",
+          "pinyin": "tuī",
+          "meaning": "push",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 3
+        },
+        {
+          "char": "接",
+          "pinyin": "jiē",
+          "meaning": "welcome / receive",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 3
+        },
+        {
+          "char": "拍",
+          "pinyin": "pāi",
+          "meaning": "pat / clap",
+          "radical": "扌",
+          "radicalId": "hand",
+          "hsk": 3
+        },
+        {
+          "char": "吃",
+          "pinyin": "chī",
+          "meaning": "eat",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 1
+        },
+        {
+          "char": "喝",
+          "pinyin": "hē",
+          "meaning": "drink",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 1
+        },
+        {
+          "char": "听",
+          "pinyin": "tīng",
+          "meaning": "listen",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 1
+        },
+        {
+          "char": "叫",
+          "pinyin": "jiào",
+          "meaning": "call",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 1
+        },
+        {
+          "char": "唱",
+          "pinyin": "chàng",
+          "meaning": "sing",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 2
+        },
+        {
+          "char": "呼",
+          "pinyin": "hū",
+          "meaning": "exhale",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 3
+        },
+        {
+          "char": "吸",
+          "pinyin": "xī",
+          "meaning": "inhale",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 3
+        },
+        {
+          "char": "味",
+          "pinyin": "wèi",
+          "meaning": "flavor",
+          "radical": "口",
+          "radicalId": "mouth",
+          "hsk": 3
+        },
+        {
+          "char": "足",
+          "pinyin": "zú",
+          "meaning": "foot / enough",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 2
+        },
+        {
+          "char": "路",
+          "pinyin": "lù",
+          "meaning": "road / path",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 2
+        },
+        {
+          "char": "跑",
+          "pinyin": "pǎo",
+          "meaning": "run",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 2
+        },
+        {
+          "char": "跳",
+          "pinyin": "tiào",
+          "meaning": "jump",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 2
+        },
+        {
+          "char": "踢",
+          "pinyin": "tī",
+          "meaning": "kick",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 2
+        },
+        {
+          "char": "跟",
+          "pinyin": "gēn",
+          "meaning": "follow",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 3
+        },
+        {
+          "char": "踏",
+          "pinyin": "tà",
+          "meaning": "tread / step",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 3
+        },
+        {
+          "char": "跃",
+          "pinyin": "yuè",
+          "meaning": "leap",
+          "radical": "足",
+          "radicalId": "foot",
+          "hsk": 3
+        },
+        {
+          "char": "走",
+          "pinyin": "zǒu",
+          "meaning": "walk",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 1
+        },
+        {
+          "char": "起",
+          "pinyin": "qǐ",
+          "meaning": "rise",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 1
+        },
+        {
+          "char": "越",
+          "pinyin": "yuè",
+          "meaning": "cross / more",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 3
+        },
+        {
+          "char": "超",
+          "pinyin": "chāo",
+          "meaning": "surpass",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 3
+        },
+        {
+          "char": "赶",
+          "pinyin": "gǎn",
+          "meaning": "hurry",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 3
+        },
+        {
+          "char": "趣",
+          "pinyin": "qù",
+          "meaning": "delight",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 3
+        },
+        {
+          "char": "赴",
+          "pinyin": "fù",
+          "meaning": "go to",
+          "radical": "走",
+          "radicalId": "walk",
+          "hsk": 3
+        },
+        {
+          "char": "力",
+          "pinyin": "lì",
+          "meaning": "strength",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 2
+        },
+        {
+          "char": "动",
+          "pinyin": "dòng",
+          "meaning": "move",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 2
+        },
+        {
+          "char": "助",
+          "pinyin": "zhù",
+          "meaning": "assist",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 2
+        },
+        {
+          "char": "加",
+          "pinyin": "jiā",
+          "meaning": "add",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 2
+        },
+        {
+          "char": "功",
+          "pinyin": "gōng",
+          "meaning": "skill / merit",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 3
+        },
+        {
+          "char": "努",
+          "pinyin": "nǔ",
+          "meaning": "strive",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 3
+        },
+        {
+          "char": "劳",
+          "pinyin": "láo",
+          "meaning": "labor",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 3
+        },
+        {
+          "char": "勇",
+          "pinyin": "yǒng",
+          "meaning": "brave",
+          "radical": "力",
+          "radicalId": "power",
+          "hsk": 3
+        }
+      ],
+      "levels": [
+        {
+          "id": "motion-1",
+          "number": 1,
+          "title": "Open Hands",
+          "zhTitle": "舒手",
+          "activeRadicals": [
+            "hand",
+            "mouth",
+            "foot",
+            "walk"
+          ],
+          "charsPerRadical": 3,
+          "goals": [
+            {
+              "obstacle": "scroll",
+              "target": 1
+            },
+            {
+              "radicalId": "hand",
+              "target": 10
+            },
+            {
+              "radicalId": "mouth",
+              "target": 10
+            }
+          ],
+          "par": {
+            "three": 18,
+            "two": 25
+          },
+          "obstacles": {
+            "scrolls": [
+              [
+                0,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "id": "motion-2",
+          "number": 2,
+          "title": "Evening Stroll",
+          "zhTitle": "晚步",
+          "activeRadicals": [
+            "hand",
+            "mouth",
+            "foot",
+            "walk",
+            "power"
+          ],
+          "charsPerRadical": 5,
+          "goals": [
+            {
+              "obstacle": "scroll",
+              "target": 2
+            },
+            {
+              "obstacle": "stone",
+              "target": 3
+            },
+            {
+              "radicalId": "foot",
+              "target": 12
+            }
+          ],
+          "par": {
+            "three": 23,
+            "two": 31
+          },
+          "obstacles": {
+            "scrolls": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "stones": [
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                1,
+                2
+              ],
+              [
+                3,
+                4,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "id": "motion-3",
+          "number": 3,
+          "title": "Calm Strength",
+          "zhTitle": "静力",
+          "activeRadicals": [
+            "hand",
+            "mouth",
+            "foot",
+            "walk",
+            "power"
+          ],
+          "charsPerRadical": 8,
+          "goals": [
+            {
+              "obstacle": "scroll",
+              "target": 2
+            },
+            {
+              "obstacle": "silk",
+              "target": 4
+            },
+            {
+              "obstacle": "stone",
+              "target": 2
+            },
+            {
+              "obstacle": "ink",
+              "target": 4
+            }
+          ],
+          "par": {
+            "three": 26,
+            "two": 35
+          },
+          "obstacles": {
+            "scrolls": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "stones": [
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                2
+              ]
+            ],
+            "silk": [
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "ink": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
